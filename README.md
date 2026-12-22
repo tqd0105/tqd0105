@@ -1,4 +1,4 @@
-<img width="2171" height="724" alt="image" src="https://github.com/user-attachments/assets/c22c0a64-e5a6-4627-a909-645370617c36" />
+<img width="2172" height="724" alt="Banner công nghệ Full-Stack Developer" src="https://github.com/user-attachments/assets/ecf851e6-b214-4b50-95a5-8df3c1c41a9d" />
 
 <p align="center">
   <a href="https://facebook.com/tqd0105" target="_blank">
